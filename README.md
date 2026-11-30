@@ -55,14 +55,3 @@ dart run bin/self_test.dart
 | `lib/book_graph.dart` | Grafo mediante lista de adyacencia |
 | `lib/library_system.dart` | Reglas de negocio e integración |
 | `docs/informe.md` | Informe completo editable |
-
-## Decisiones que se deben poder explicar
-
-- La pila usa LIFO porque el último movimiento es el primero que se retira.
-- La cola usa FIFO porque los usuarios deben ser atendidos por orden de llegada.
-- La búsqueda binaria divide el intervalo, pero necesita datos ordenados.
-- La tabla hash transforma el ISBN en una posición y resuelve colisiones con listas.
-- El ABB mantiene ISBN menores a la izquierda y mayores a la derecha.
-- El AVL realiza rotaciones para evitar que el árbol se convierta en una lista.
-- El grafo representa relaciones de muchos a muchos entre libros.
-
